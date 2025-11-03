@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMERICANSHOPCREW | Vitaminas y Suplementos Originales</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --luxury-navy: #f6f6f6;
+            --luxury-blue: #fafdff;
+            --luxury-aqua: #1a4a8d;
+            --luxury-light-blue: #1a4a8d;
+            --luxury-white: #ffffff;
+            --luxury-light-gray: #ffffff;
+            --luxury-gray: #2C2C2C;
+            --luxury-dark-text: #050505;
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--luxury-white);
+            color: var(--luxury-dark-text);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--luxury-dark-text);
+        }
+
+        .elegant-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+
+        .aqua-text {
+            color: var(--luxury-aqua);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        /* Navegación */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition);
+            background-color: var(--luxury-navy);
+            color: var(--luxury-dark-text);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav.scrolled {
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 24px;
+            color: var(--luxury-dark-text);
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--luxury-light-blue);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            color: var(--luxury-dark-text);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--luxury-light-blue);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--luxury-light-blue);
+        }
+
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-icon {
+            font-size: 18px;
+            color: var(--luxury-dark-text);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .nav-icon:hover {
+            color: var(--luxury-light-blue);
+        }
+
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, var(--luxury-navy) 0%, var(--luxury-blue) 100%);
+            color: var(--luxury-dark-text);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            font-weight: 400;
+            color: var(--luxury-dark-text);
+        }
+
+        .hero h2 {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            font-weight: 400;
+            color: var(--luxury-light-blue);
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            color: var(--luxury-dark-text);
+            opacity: 0.9;
+        }
+
+        .tagline {
+            font-style: italic;
+            margin-bottom: 30px;
+            color: var(--luxury-dark-text);
+            opacity: 0.8;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 35px;
+            background-color: var(--luxury-light-blue);
+            color: var(--luxury-white);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            border: 1px solid var(--luxury-light-blue);
+            text-transform: uppercase;
+            border-radius: 4px;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--luxury-light-blue);
+            transform: translateY(-3px);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--luxury-light-blue);
+            color: var(--luxury-white);
+            border-color: var(--luxury-light-blue);
+            margin-left: 15px;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: transparent;
+            color: var(--luxury-light-blue);
+        }
+
+        .btn-container {
+            display: flex;
+            gap: 15px;
+        }
+
+        .hero-image {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50%;
+            height: 80%;
+            background: url('https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80') no-repeat center center;
+            background-size: cover;
+            opacity: 0.8;
+            border-radius: 10px 0 0 10px;
+        }
+
+        /* Sección Calidad */
+        .quality {
+            background-color: var(--luxury-white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-title h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 400;
+            color: var(--luxury-dark-text);
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--luxury-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .quality-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .quality-card {
+            text-align: center;
+            padding: 50px 30px;
+            transition: var(--transition);
+            background-color: var(--luxury-light-gray);
+            border: 1px solid rgba(26, 74, 141, 0.1);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .quality-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--luxury-light-blue);
+        }
+
+        .quality-icon {
+            font-size: 40px;
+            margin-bottom: 25px;
+            color: var(--luxury-light-blue);
+        }
+
+        .quality-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+            font-weight: 500;
+            color: var(--luxury-dark-text);
+        }
+
+        .quality-card p {
+            color: var(--luxury-gray);
+            font-size: 0.95rem;
+        }
+
+        /* Sección Marcas */
+        .brands {
+            background-color: var(--luxury-light-gray);
+            padding: 100px 0;
+        }
+
+        .brands-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .brand-card {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--luxury-white);
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .brand-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--luxury-dark-text);
+            margin-top: 15px;
+        }
+
+        .brand-category {
+            font-size: 0.8rem;
+            color: var(--luxury-gray);
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Sección Mayoristas */
+        .wholesale {
+            background-color: var(--luxury-white);
+        }
+
+        .wholesale-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .wholesale-card {
+            margin-bottom: 50px;
+            padding: 50px;
+            background-color: var(--luxury-light-gray);
+            border-left: 4px solid var(--luxury-light-blue);
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .wholesale-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+            color: var(--luxury-dark-text);
+            font-weight: 500;
+        }
+
+        .wholesale-card p {
+            color: var(--luxury-gray);
+            margin-bottom: 15px;
+        }
+
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            position: relative;
+        }
+
+        .process-steps:before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--luxury-light-blue), transparent);
+            z-index: 1;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            flex: 1;
+        }
+
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background-color: var(--luxury-white);
+            color: var(--luxury-dark-text);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-weight: 600;
+            font-size: 1.5rem;
+            transition: var(--transition);
+            border: 2px solid var(--luxury-light-blue);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .step:hover .step-number {
+            background-color: var(--luxury-light-blue);
+            color: var(--luxury-white);
+            transform: scale(1.1);
+        }
+
+        .step p {
+            font-size: 0.9rem;
+            color: var(--luxury-gray);
+            max-width: 150px;
+            margin: 0 auto;
+        }
+
+        /* Sección Catálogo */
+        .catalog {
+            background-color: var(--luxury-light-gray);
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .catalog-category {
+            background-color: var(--luxury-white);
+            padding: 40px 30px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .catalog-category:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--luxury-light-blue);
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--luxury-dark-text);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .category-brands {
+            font-weight: 500;
+            margin-bottom: 15px;
+            color: var(--luxury-gray);
+        }
+
+        .category-price {
+            font-weight: 600;
+            color: var(--luxury-dark-text);
+            font-size: 1.2rem;
+            margin-top: 20px;
+        }
+
+        .presentations {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: var(--luxury-gray);
+        }
+
+        /* Sección CTA */
+        .cta {
+            background: linear-gradient(135deg, var(--luxury-light-blue) 0%, var(--luxury-aqua) 100%);
+            color: var(--luxury-white);
+            text-align: center;
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .cta:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80') no-repeat center center;
+            background-size: cover;
+            opacity: 0.1;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            font-weight: 400;
+            color: var(--luxury-white);
+        }
+
+        .cta p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .cta .btn {
+            background-color: var(--luxury-white);
+            color: var(--luxury-light-blue);
+            border-color: var(--luxury-white);
+        }
+
+        .cta .btn:hover {
+            background-color: transparent;
+            color: var(--luxury-white);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--luxury-dark-text);
+            color: var(--luxury-white);
+            padding: 80px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+            font-weight: 500;
+            font-family: 'Playfair Display', serif;
+            color: var(--luxury-white);
+        }
+
+        .footer-section p, .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 10px;
+            display: block;
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--luxury-light-blue);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--luxury-light-blue);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.8rem;
+        }
+
+        /* Animaciones */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: var(--transition);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Menú Móvil */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 280px;
+            height: 100vh;
+            background-color: var(--luxury-navy);
+            z-index: 1002;
+            transition: var(--transition);
+            padding: 100px 30px 30px;
+            box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .mobile-menu.active {
+            right: 0;
+        }
+        
+        .mobile-links {
+            list-style: none;
+        }
+        
+        .mobile-links li {
+            margin-bottom: 20px;
+        }
+        
+        .mobile-links a {
+            color: var(--luxury-dark-text);
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            display: block;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+        
+        .mobile-links a:hover {
+            color: var(--luxury-light-blue);
+        }
+        
+        .close-menu {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            font-size: 24px;
+            color: var(--luxury-dark-text);
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .menu-toggle {
+                display: block;
+            }
+            
+            .hero-image {
+                width: 40%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                text-align: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.1rem;
+            }
+            
+            .hero-image {
+                display: none;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .btn-container {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .btn {
+                margin: 0;
+            }
+            
+            .process-steps {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .process-steps:before {
+                display: none;
+            }
+            
+            .cta h2 {
+                font-size: 2.2rem;
+            }
+            
+            .brands-container {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">AMERICAN <span>SHOP CREW</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#calidad">Calidad</a></li>
+                <li><a href="#marcas">Marcas</a></li>
+                <li><a href="#mayoristas">Mayoristas</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://wa.me/573001234567" class="nav-icon" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menú Móvil -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="close-menu" id="closeMenu">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#calidad">Calidad</a></li>
+            <li><a href="#marcas">Marcas</a></li>
+            <li><a href="#mayoristas">Mayoristas</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="elegant-title">Vitaminas y Suplementos <span class="aqua-text">Originales</span></h1>
+                <h2>Desde EE.UU. a Colombia</h2>
+                <p>Distribuimos vitaminas y suplementos 100% originales de las mejores marcas internacionales, con garantía de autenticidad, precios mayoristas y entrega inmediata en Medellín.</p>
+                <p class="tagline">"Energía, salud y bienestar auténtico — directo desde EE.UU."</p>
+                <div class="btn-container">
+                    <a href="#contacto" class="btn">Contactar Ahora</a>
+                    <a href="https://wa.me/573001234567?text=Hola,%20estoy%20interesado%20en%20sus%20vitaminas%20originales" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image"></div>
+    </section>
+
+    <!-- Sección Calidad -->
+    <section id="calidad" class="quality">
+        <div class="container">
+            <div class="section-title">
+                <h2>Calidad <span class="aqua-text">Garantizada</span></h2>
+                <p>Conoce por qué nuestras vitaminas son 100% originales</p>
+            </div>
+            <div class="quality-grid">
+                <div class="quality-card fade-in">
+                    <div class="quality-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Productos Originales y Nuevos</h3>
+                    <p>Importados directamente desde EE.UU. y distribuidos por fabricantes oficiales. Sellados, con código de lote verificable y fecha de vencimiento vigente.</p>
+                </div>
+                <div class="quality-card fade-in">
+                    <div class="quality-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Calidad Premium</h3>
+                    <p>Cada suplemento se almacena en condiciones controladas para preservar su potencia y calidad. No manejamos réplicas, muestras ni productos de segunda.</p>
+                </div>
+                <div class="quality-card fade-in">
+                    <div class="quality-icon">
+                        <i class="fas fa-check-double"></i>
+                    </div>
+                    <h3>Control de Autenticidad</h3>
+                    <p>Sellos originales del fabricante, códigos y lotes verificables, etiquetas con número de lote y presentación original, empaque intacto y con sello de seguridad.</p>
+                </div>
+                <div class="quality-card fade-in">
+                    <div class="quality-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Garantía y Confianza</h3>
+                    <p>Garantía total de autenticidad y posibilidad de cambio por defectos de fábrica o daños en transporte.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Marcas -->
+    <section id="marcas" class="brands">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestras <span class="aqua-text">Marcas</span></h2>
+                <p>Trabajamos con las mejores marcas internacionales de vitaminas y suplementos</p>
+            </div>
+            <div class="brands-container">
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Kirkland</div>
+                    <div class="brand-category">Vitaminas & Minerales</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Nature's Bounty</div>
+                    <div class="brand-category">Vitaminas & Suplementos</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Now</div>
+                    <div class="brand-category">Vitaminas & Minerales</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Centrum</div>
+                    <div class="brand-category">Multivitamínicos</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Nature Made</div>
+                    <div class="brand-category">Vitaminas & Suplementos</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Sports Research</div>
+                    <div class="brand-category">Suplementos Deportivos</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Puritan's Pride</div>
+                    <div class="brand-category">Vitaminas & Minerales</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Solgar</div>
+                    <div class="brand-category">Vitaminas Premium</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Garden of Life</div>
+                    <div class="brand-category">Vitaminas Orgánicas</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Bronson</div>
+                    <div class="brand-category">Vitaminas & Minerales</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Life Extension</div>
+                    <div class="brand-category">Vitaminas Avanzadas</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">NATURELO</div>
+                    <div class="brand-category">Vitaminas Naturales</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Mayoristas -->
+    <section id="mayoristas" class="wholesale">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mayoristas, <span class="aqua-text">Envíos y Pedidos</span></h2>
+                <p>Cómo hacer parte de nuestro sistema mayorista de vitaminas</p>
+            </div>
+            <div class="wholesale-content">
+                <div class="wholesale-card fade-in">
+                    <h3>¿Qué es ser mayorista?</h3>
+                    <p>Compras desde <strong>12 unidades en adelante</strong>. Accedes a precios preferenciales, prioridad de stock y soporte en surtido. Puedes combinar diferentes marcas y productos en tu pedido.</p>
+                </div>
+                
+                <div class="wholesale-card fade-in">
+                    <h3>Envíos y entregas</h3>
+                    <p>Entrega inmediata en Medellín. Envíos a toda Colombia mediante Servientrega, Envia o DHL. Empaque seguro y protegido para evitar daños.</p>
+                </div>
+
+                <h3 style="margin-top: 50px; margin-bottom: 30px; text-align: center; font-size: 1.5rem;">Cómo hacer tu pedido</h3>
+                <div class="process-steps">
+                    <div class="step fade-in">
+                        <div class="step-number">1</div>
+                        <p>Revisa los catálogos de marcas disponibles.</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">2</div>
+                        <p>Elige las referencias o envía fotos del producto deseado.</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">3</div>
+                        <p>Indica las unidades (mínimo 12).</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">4</div>
+                        <p>Recibe tu cotización y confirma el pedido.</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">5</div>
+                        <p>Realiza el pago y recibe tu guía de envío.</p>
+                    </div>
+                </div>
+                
+                <div class="wholesale-card fade-in" style="margin-top: 50px;">
+                    <h3>Formas de pago</h3>
+                    <p>Transferencias a Bancolombia o Nequi. Pagos en efectivo (Medellín). Pagos en pesos colombianos o dólares.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Catálogo -->
+    <section id="catalogo" class="catalog">
+        <div class="container">
+            <div class="section-title">
+                <h2>Catálogo de <span class="aqua-text">Vitaminas</span></h2>
+                <p>Vitaminas Originales de Marcas Premium 🇺🇸 — Venta Mayorista</p>
+            </div>
+            <div class="catalog-grid">
+                <div class="catalog-category fade-in">
+                    <div class="category-icon">💊</div>
+                    <h3 class="category-title">Multivitamínicos</h3>
+                    <div class="category-brands">Centrum, Nature Made, Kirkland, Nature's Bounty</div>
+                    <div class="category-price">Desde $80.000 hasta $180.000 COP por unidad</div>
+                    <div class="presentations">Tabletas · Cápsulas · Gomitas · Líquido</div>
+                </div>
+                
+                <div class="catalog-category fade-in">
+                    <div class="category-icon">🏃</div>
+                    <h3 class="category-title">Suplementos Deportivos</h3>
+                    <div class="category-brands">Sports Research, Now, Optimum Nutrition, MuscleTech</div>
+                    <div class="category-price">Desde $120.000 hasta $250.000 COP por unidad</div>
+                    <div class="presentations">Proteínas · Aminoácidos · Creatina · Pre-entrenos</div>
+                </div>
+
+                <div class="catalog-category fade-in">
+                    <div class="category-icon">🌿</div>
+                    <h3 class="category-title">Vitaminas Especializadas</h3>
+                    <div class="category-brands">Solgar, Garden of Life, Life Extension, NATURELO</div>
+                    <div class="category-price">Desde $150.000 hasta $300.000 COP por unidad</div>
+                    <div class="presentations">Vitamina D · Vitamina C · Complejo B · Minerales</div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <p>"Todos nuestros productos son 100% originales, sellados y con código de autenticidad. Compra segura, envío rápido y asesoría personalizada para mayoristas."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Listo para Comenzar?</h2>
+                <p>Contáctanos hoy mismo y descubre por qué somos el proveedor preferido de vitaminas originales importadas en Colombia.</p>
+                <a href="https://wa.me/573001234567?text=Hola,%20estoy%20interesado%20en%20sus%20vitaminas%20originales" class="btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AMERICAN SHOP CREW</h3>
+                    <p>Vitaminas auténticas, salud y bienestar — importadas directamente desde EE.UU.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/573001234567" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-phone"></i> WhatsApp: +57 300 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> Email: info@americanshopcrew.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Medellín, Colombia</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#calidad">Calidad</a>
+                    <a href="#marcas">Marcas</a>
+                    <a href="#mayoristas">Mayoristas</a>
+                    <a href="#catalogo">Catálogo</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AMERICAN SHOP CREW. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Efecto de navegación al hacer scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Animación de elementos al hacer scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = function() {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', fadeInOnScroll);
+        fadeInOnScroll();
+
+        // Menú móvil
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMenu = document.getElementById('closeMenu');
+
+        menuToggle.addEventListener('click', function() {
+            mobileMenu.classList.add('active');
+        });
+
+        closeMenu.addEventListener('click', function() {
+            mobileMenu.classList.remove('active');
+        });
+
+        // Smooth scrolling para enlaces de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Cerrar menú móvil si está abierto
+                    mobileMenu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
